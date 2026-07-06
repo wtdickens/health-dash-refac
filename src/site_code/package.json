@@ -1,0 +1,10 @@
+{
+  "name": "site_code",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "echo \"Hook up your site dev server here\"",
+    "build": "echo \"Hook up your site production build here\"",
+    "test": "echo \"No frontend tests configured yet\""
+  }
+}
